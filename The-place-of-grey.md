@@ -1,0 +1,1 @@
+Within the void lays a place where the consumed kings once laid, it is claimed to be home to many rare items... residing in a armoury beyond the grey throne where its eternal watcher resides.
