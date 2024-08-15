@@ -1,1 +1,1 @@
-Long since dead the consumed kings of grey place reside in their coffins, seen as no more then an example of what is forgotten as the place started to crumble.
+Long since dead the consumed kings of grey place reside in their coffins, seen as no more then an example of what is forgotten as the place started to crumble with their death their influence has since been forgotten.
