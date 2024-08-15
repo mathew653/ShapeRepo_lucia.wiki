@@ -1,0 +1,1 @@
+The blood reaver is a blade held in the place of grey, it is claimed to cut through anything.
