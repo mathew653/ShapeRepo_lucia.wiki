@@ -1,1 +1,1 @@
-A place of mostly dark, it is thought of a realm of floating islands some places have crystaline trees, others barren wastes, it was once part of the realm of mirrors.
+A place of mostly dark, it is thought of a realm of floating islands some places have crystalline trees, others barren wastes, it was once part of the realm of mirrors before it was broken off.
