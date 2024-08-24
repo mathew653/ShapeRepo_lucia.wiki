@@ -1,9 +1,9 @@
 A commonly spoke language in the void is void tongue.
-
-Lu'ik = They
-Lu'sul = Him
-Lu'sil = Her
-Va'nar = Hate
-fo = ice
-va = flame or fire
-ru = water
+<br />
+Lu'ik = They<br />
+Lu'sul = Him<br />
+Lu'sil = Her<br />
+Va'nar = Hate<br />
+fo = ice<br />
+va = flame or fire<br />
+ru = water<br />
